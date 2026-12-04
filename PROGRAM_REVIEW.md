@@ -2,7 +2,7 @@
 
 ## Current goal and assumptions
 
-The schedule now prepares for 21.1 km. October 17, 2027 is provisional while the half-marathon date is confirmed. The event start time needs confirmation. The original October 26, 2026 start and saved browser logs are preserved. Calendar dates are a framework that needs adjustment when training is repeated or interrupted.
+The schedule now prepares for 21.1 km. The user confirmed October 17, 2027 as the half-marathon date. The event start time needs confirmation. The original October 26, 2026 start and saved browser logs are preserved. Calendar dates are a framework that needs adjustment when training is repeated or interrupted.
 
 ## Training structure
 

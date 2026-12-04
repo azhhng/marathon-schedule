@@ -17,7 +17,7 @@ The separate local `toronto-2027/` checkout and deployment archive are ignored h
 
 ## Half-marathon training route
 
-The goal is a first 21.1 km half marathon. October 17, 2027 is a provisional date carried over from the original race, pending confirmation of the half-marathon date and start time.
+The goal is a first 21.1 km half marathon. The half marathon is October 17, 2027, confirmed by the user. The event start time needs confirmation.
 
 The first ten weeks use run/walk minutes. Three runs build toward four from February if recovery supports it. The extended base phase builds toward comfortable 25–30 km weeks, with lower-volume weeks and optional rest or other enjoyable activity. The half-marathon build starts July 26 if ready.
 
