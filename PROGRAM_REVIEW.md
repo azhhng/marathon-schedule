@@ -1,100 +1,35 @@
-# Program consistency review — October 25, 2026
+# Half-marathon program review — December 3, 2026
 
-## Result
+## Current goal and assumptions
 
-All 51 weeks were audited against the current agreed program. Calendar boundaries, run counts, scheduled distances, checkpoints, optional pace work, taper, and fueling arithmetic are consistent. The running distances were not increased or reduced during this review.
+The schedule now prepares for 21.1 km. October 17, 2027 is provisional while the half-marathon date is confirmed. The event start time needs confirmation. The original October 26, 2026 start and saved browser logs are preserved. Calendar dates are a framework that needs adjustment when training is repeated or interrupted.
 
-This is an internal consistency review, not a prediction of an individual's readiness or an assurance that the future peak workload will be suitable.
+## Training structure
 
-## Corrections
+- Weeks 1–10 use three run/walk sessions with recovery days between. Use the most recent comfortable intervals if scheduled ones feel too demanding.
+- Weeks 11–22 build consistency and introduce a fourth easy run when ready.
+- Weeks 23–39 build and maintain a comfortable 25–30 km base. Easier weeks allow recovery. Review planned breaks, progression and longer outings with a qualified running coach.
+- Weeks 40–49 form the specific half-marathon build. All faster sections are optional and fit within existing distance in easier weeks.
+- The largest training week is September 27–October 3, with Tuesday 6 km, Wednesday 7 km, Thursday 6 km and Sunday up to 16 km. Total 35 km.
+- The longest training run is provisionally 16 km. At 9:00/km that takes about 2 hours 24 minutes, so duration and recovery should guide shortening it.
+- Two taper weeks start October 4. The first totals 22 km. Race week has Tuesday 3 km, Wednesday 2 km, an optional Friday 2 km, and Sunday's 21.0975 km race. Training and race totals display separately.
+- May 9 and July 11 both have comfortable 10 km checkpoints replacing Sunday's run.
+- Optional steady-effort practice occurs August 11, September 1 and September 22, only after comfortable consistent training.
 
-- **Race week:** the display and chart now distinguish 9 km of training from the 42.195 km race. The underlying combined distance remains 51.195 km. There are three short easy sessions plus the marathon; Friday's 2 km is explicitly an optional shakeout.
-- **Strength:** removed strength suggestions from Monday/Saturday recovery cards. Start one optional session after Tuesday from Week 2 only if the first runs feel comfortable. Thursday becomes an optional second session from Week 4. Keep strength light in the taper and omit it in race week. Exercise examples and repetitions are expandable within sessions.
-- **Warm-up and units:** first ten weeks use total session minutes, including two 5-minute walks. Later kilometre targets cover the main run/walk section, including walking breaks; add the warm-up and cool-down walks. The log records actual total distance/time including those walks. Race day follows the rehearsed race routine.
-- **Fueling:** early guidance explicitly means no *mid-run* carbohydrate requirement for comfortable short sessions with normal meals, not avoiding carbs in meals. Weekend long-run breakfast guidance is separate from after-work snacks. Five selected Sunday sessions have fueling-rehearsal prompts linked to the Fueling tab.
-- **Documentation and publishing:** corrected stale local documentation, synchronized local preview files with `docs`, and added content-based versions for every browser asset to avoid showing older instructions.
+## Consistency checks
 
-## Current structure
+The automated checks cover all 51 calendar weeks, phase boundaries, run counts, sums, peak distance, checkpoint replacement, optional effort practice, taper, warm-up units, strength placement, fueling arithmetic, all app views and existing-log preservation. They also check for stale full-marathon distances and browser asset versions.
 
-- Start: October 26, 2026. Race: October 17, 2027, 8 AM, using the user's supplied race details.
-- Three runs weekly initially; four from February 1 if ready; five from June 28 if ready.
-- Build toward a repeatable 38–40 km four-day base before the five-day block. This may require repeating weeks rather than following dates automatically.
-- Five-day pattern: Tuesday, Wednesday, Thursday, Saturday, Sunday. Monday/Friday do not contain runs until the race-week Friday shakeout.
-- May 9: 10K checkpoint. July 11: controlled half-marathon checkpoint. Each replaces Sunday's run.
-- Optional Wednesday pace sessions: July 21, August 11, September 15. Each is within the existing distance in a cutback week and may be replaced by entirely easy running.
-- Peak: September 20–26, 70 km across 9 + 14 + 8 + 4 + 35 km. Longest run is Sunday, September 26.
-- Taper training totals: 46 km, 33 km, then 9 km before race day.
+Early minutes include warm-up and cool-down walks. Later planned kilometres cover the main run/walk section, including walking breaks. The log captures actual total distance and time.
 
-## Decisions still dependent on real training
+## Fueling
 
-- **70 km and 35 km are provisional.** At 7:30/km, 35 km is about 4 hours 23 minutes; time on feet, recovery, and available time must be reviewed before attempting it. A shorter long run or lower-volume week remains valid.
-- A controlled half marathon helps assess endurance, fueling, and recovery; it is not a stand-alone predictor of a sub-five-hour marathon.
-- Fuel and sodium needs remain individual. Calculator portions are label-based examples, and carbohydrate in drinks counts toward the total. No fixed fluid/sodium dose is imposed.
-- The discussion of body weight does not add a weight-loss requirement, calorie prescription, or public personal measurements to the program.
-
-## Week-by-week audit
-
-First-phase minutes include warm-up and cool-down. Later kilometre targets exclude those two walks. Strength sessions are optional and excluded from run counts.
-
-| Week | Monday | Phase | Runs (race included) | Weekly target | Sunday | Check-in |
-|---|---|---|---:|---|---|---|
-| 1 | 2026-10-26 | Learn to run | 3 | 90 min | 30 min session |  |
-| 2 | 2026-11-02 | Learn to run | 3 | 93 min | 31 min session |  |
-| 3 | 2026-11-09 | Learn to run | 3 | 102 min | 34 min session |  |
-| 4 | 2026-11-16 | Learn to run | 3 | 102 min | 34 min session | Repeat interval week |
-| 5 | 2026-11-23 | Learn to run | 3 | 105 min | 35 min session |  |
-| 6 | 2026-11-30 | Learn to run | 3 | 114 min | 38 min session |  |
-| 7 | 2026-12-07 | Learn to run | 3 | 120 min | 40 min session |  |
-| 8 | 2026-12-14 | Learn to run | 3 | 102 min | 34 min session |  |
-| 9 | 2026-12-21 | Learn to run | 3 | 114 min | 38 min session |  |
-| 10 | 2026-12-28 | Learn to run | 3 | 132 min | 44 min session | 15-minute running bouts |
-| 11 | 2027-01-04 | Build consistency | 3 | 10 km | 4 km | Optional 20-minute continuous trial |
-| 12 | 2027-01-11 | Build consistency | 3 | 11 km | 5 km | Optional 25-minute trial |
-| 13 | 2027-01-18 | Build consistency | 3 | 10 km | 4 km | Optional 30-minute trial |
-| 14 | 2027-01-25 | Build consistency | 3 | 12 km | 5 km |  |
-| 15 | 2027-02-01 | Build consistency | 4 | 14 km | 5 km | First four-run week |
-| 16 | 2027-02-08 | Build consistency | 4 | 16 km | 6 km |  |
-| 17 | 2027-02-15 | Build consistency | 4 | 14 km | 5 km |  |
-| 18 | 2027-02-22 | Build consistency | 4 | 18 km | 7 km |  |
-| 19 | 2027-03-01 | Build consistency | 4 | 20 km | 8 km |  |
-| 20 | 2027-03-08 | Build consistency | 4 | 17 km | 6 km |  |
-| 21 | 2027-03-15 | Build consistency | 4 | 22 km | 8 km |  |
-| 22 | 2027-03-22 | Build consistency | 4 | 24 km | 9 km |  |
-| 23 | 2027-03-29 | Establish your base | 4 | 24 km | 9 km |  |
-| 24 | 2027-04-05 | Establish your base | 4 | 26 km | 11 km |  |
-| 25 | 2027-04-12 | Establish your base | 4 | 22 km | 9 km |  |
-| 26 | 2027-04-19 | Establish your base | 4 | 28 km | 12 km |  |
-| 27 | 2027-04-26 | Establish your base | 4 | 30 km | 13 km |  |
-| 28 | 2027-05-03 | Establish your base | 4 | 26 km | 10 km | 10K checkpoint replaces Sunday |
-| 29 | 2027-05-10 | Establish your base | 4 | 32 km | 14 km |  |
-| 30 | 2027-05-17 | Establish your base | 4 | 35 km | 16 km |  |
-| 31 | 2027-05-24 | Establish your base | 4 | 28 km | 12 km |  |
-| 32 | 2027-05-31 | Establish your base | 4 | 38 km | 16 km | Base readiness review |
-| 33 | 2027-06-07 | Establish your base | 4 | 40 km | 16 km | Base readiness review |
-| 34 | 2027-06-14 | Marathon build | 4 | 40 km | 16 km | Marathon block starts |
-| 35 | 2027-06-21 | Marathon build | 4 | 42 km | 18 km |  |
-| 36 | 2027-06-28 | Marathon build | 5 | 34 km | 12 km | First five-run week; cutback |
-| 37 | 2027-07-05 | Marathon build | 5 | 47.1 km | 21.1 km | Controlled half marathon replaces Sunday |
-| 38 | 2027-07-12 | Marathon build | 5 | 51 km | 22 km |  |
-| 39 | 2027-07-19 | Marathon build | 5 | 42 km | 16 km | Optional pace practice; cutback |
-| 40 | 2027-07-26 | Marathon build | 5 | 55 km | 24 km |  |
-| 41 | 2027-08-02 | Marathon build | 5 | 58 km | 26 km |  |
-| 42 | 2027-08-09 | Marathon build | 5 | 45 km | 18 km | Optional pace practice; cutback |
-| 43 | 2027-08-16 | Marathon build | 5 | 62 km | 28 km |  |
-| 44 | 2027-08-23 | Marathon build | 5 | 60 km | 24 km |  |
-| 45 | 2027-08-30 | Marathon build | 5 | 48 km | 20 km |  |
-| 46 | 2027-09-06 | Marathon build | 5 | 66 km | 30 km |  |
-| 47 | 2027-09-13 | Marathon build | 5 | 52 km | 22 km | Optional pace practice; cutback |
-| 48 | 2027-09-20 | Marathon build | 5 | 70 km | 35 km | Provisional peak; review time and recovery |
-| 49 | 2027-09-27 | Taper & race | 5 | 46 km | 20 km | Taper |
-| 50 | 2027-10-04 | Taper & race | 5 | 33 km | 12 km | Taper |
-| 51 | 2027-10-11 | Taper & race | 4 | 9 km training + 42.195 km race | Marathon | Race October 17 at 8 AM (user supplied) |
+Race guidance covers the half-marathon distance and uses expected duration and practised foods. The race calculator opens with an editable three-hour example at 30 g carbohydrate per hour. Food label values and calculator portions are examples. Maintain regular meals and adequate energy for training and recovery. Review individual needs with a sports dietitian if needed.
 
 ## References
 
-- [NHS beginner run/walk guidance](https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/)
-- [Hal Higdon beginner structure and three-week taper](https://www.halhigdon.com/training-programs/marathon-training/novice-1-marathon/)
-- [CDC strength guidance](https://www.cdc.gov/physical-activity-basics/guidelines/adults.html)
-- [AIS carbohydrate and fueling guidance](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink/how-and-when-do-i-use-it)
+- [Hal Higdon beginner half-marathon structure](https://www.halhigdon.com/training-programs/half-marathon-training/novice-1-half-marathon/)
+- [Youth running consensus and individual, supervised progression](https://doi.org/10.1136/bjsports-2020-102518)
+- [AIS carbohydrate guidance](https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink/how-and-when-do-i-use-it)
 
-The schedule is a custom framework, not an official copy of any named plan.
+This is a custom framework. A single previous run does not establish readiness for its future targets.

@@ -1,6 +1,6 @@
-# Marathon schedule
+# Half-marathon schedule
 
-A personal training companion for the October 17, 2027 Toronto Waterfront Marathon.
+A personal training companion for a first Toronto half marathon in 2027.
 
 ## Website
 
@@ -15,19 +15,21 @@ Run logs stay in the current browser and do not sync between devices or website 
 
 The separate local `toronto-2027/` checkout and deployment archive are ignored here; they are not required for GitHub Pages.
 
-## Higher-volume training route
+## Half-marathon training route
 
-The beginner run/walk and consistency phases stay unchanged. The base phase builds toward 38–40 km across four runs before marathon preparation. Five runs begin June 28, 2027 with a short Saturday run introduced in a cutback week, conditional on handling four days and the base volume comfortably. Monday and Friday are non-running days through the five-day build and the first two taper weeks; race week includes an optional 2 km Friday shakeout.
+The goal is a first 21.1 km half marathon. October 17, 2027 is a provisional date carried over from the original race, pending confirmation of the half-marathon date and start time.
 
-The marathon build includes repeated 50–60 km weeks and a 70 km peak in Week 48 (September 20–26): Tuesday 9 km, Wednesday 14 km, Thursday 8 km, Saturday 4 km, Sunday up to 35 km. Recovery weeks and a three-week taper remain. The three optional pace sessions now fall in lower-volume weeks. Race week retains 9 km of easy running before the marathon.
+The first ten weeks use run/walk minutes. Three runs build toward four from February if recovery supports it. The extended base phase builds toward comfortable 25–30 km weeks, with lower-volume weeks and optional rest or other enjoyable activity. The half-marathon build starts July 26 if ready.
 
-Later targets require normal recovery and sufficient training time. Hold or reduce volume when needed; missed runs are not made up. The 35 km long run remains provisional and depends on duration and recovery.
+The peak training week is September 27–October 3, with 6 + 7 + 6 + 16 = 35 km across Tuesday, Wednesday, Thursday and Sunday. The 16 km long run is a provisional ceiling to review with a qualified running coach based on duration and recovery. October 4 starts a two-week taper. Race week has 7 km of easy training plus the 21.0975 km race. Both May 9 and July 11 checkpoints are comfortable 10 km outings replacing Sunday’s run.
+
+Progression follows current fitness, energy, recovery and enjoyment. Repeat, shorten or take a break from the framework when needed. The app does not automatically reschedule dates after repeated weeks. A coach can help review the plan and breaks before the longer-distance block.
 
 ## Consistency and maintenance
 
 See [PROGRAM_REVIEW.md](PROGRAM_REVIEW.md) for the full 51-week audit, current targets, unit definitions, and remaining readiness decisions.
 
-Optional strength is attached to Tuesday/Thursday easy runs, phased in gradually, reduced in the taper, and omitted in race week. Recovery-day walking remains optional. Race week summaries display 9 km training plus the marathon separately.
+Optional strength is attached to Tuesday/Thursday easy runs, phased in gradually, reduced in the taper, and omitted in race week. Recovery-day walking remains optional. Race week summaries display 7 km training plus the half marathon separately.
 
 After editing files in `docs/`:
 

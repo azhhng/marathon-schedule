@@ -42,7 +42,7 @@ test('all 51 Monday–Sunday weeks and five phases lead to the supplied race dat
   assert.equal(m.dateFor(m.weeks[50],m.weeks[50].runs.at(-1)), '2027-10-17');
 });
 
-test('run/walk totals, continuous bridge, and 3 → 4 → 5 frequency are consistent', () => {
+test('run/walk totals, continuous bridge, and 3 → 4 frequency are consistent', () => {
   const m=loadProgram();
   assert.equal(m.weeks[0].runs[0].minutes,30);
   assert.equal(m.weeks[0].minutes,90);
@@ -50,34 +50,30 @@ test('run/walk totals, continuous bridge, and 3 → 4 → 5 frequency are consis
   for(const [index,minutes] of [[10,20],[11,25],[12,30]])
     assert(m.weeks[index].runs[0].detail.includes(minutes+' min'));
   for(let i=0;i<14;i++)assert.equal(m.weeks[i].runs.length,3);
-  for(let i=14;i<35;i++)assert.equal(m.weeks[i].runs.length,4);
-  for(let i=35;i<50;i++)assert.equal(m.weeks[i].runs.length,5);
-  assert.equal(m.weeks[35].start,'2027-06-28');
-  assert(m.weeks[35].recovery);
+  for(let i=14;i<=50;i++)assert.equal(m.weeks[i].runs.length,4);
   assert(m.weekNote(m.weeks[14]).includes('four-run'));
-  assert(m.weekNote(m.weeks[35]).includes('five-run'));
+  assert(m.weekNote(m.weeks[39]).includes('25–30 km'));
 });
 
-test('weekly distances add up; peak is 70 km with a provisional 35 km Sunday', () => {
+test('half-marathon distances add up, with a 35 km peak and 16 km maximum training run', () => {
   const m=loadProgram();
-  for(const w of m.weeks.filter(w=>w.total!==null))
-    assert(Math.abs(w.total-w.runs.reduce((s,r)=>s+r.km,0))<1e-8);
-  assert.equal(m.weeks[31].total,38);
-  assert.equal(m.weeks[32].total,40);
-  assert.equal(Math.max(...m.weeks.map(w=>w.trainingKm||0)),70);
-  const peak=m.weeks[47];
-  assert.equal(peak.start,'2027-09-20');
-  assert.equal(peak.runs.map(r=>r.km).join(','),'9,14,8,4,35');
-  assert.equal(peak.runs.map(r=>r.day).join(','),'1,2,3,5,6');
-  assert.equal(m.dateFor(peak,peak.runs.at(-1)),'2027-09-26');
-  assert(peak.runs.at(-1).detail.includes('4 hours 23 minutes'));
-  assert(m.weekNote(peak).includes('not a compulsory test'));
-  assert.equal(m.chartKmMax,70);
+  for(const w of m.weeks.filter(w=>w.total!==null)){
+    assert(Math.abs(w.total-w.runs.reduce((sum,r)=>sum+r.km,0))<1e-8);
+    assert(w.runs.every(r=>r.race||r.km<=16));
+  }
+  assert.equal(Math.max(...m.weeks.map(w=>w.trainingKm||0)),35);
+  const peak=m.weeks[48];
+  assert.equal(peak.start,'2027-09-27');
+  assert.equal(peak.runs.map(r=>r.km).join(','),'6,7,6,16');
+  assert.equal(peak.runs.map(r=>r.day).join(','),'1,2,3,6');
+  assert.equal(m.dateFor(peak,peak.runs.at(-1)),'2027-10-03');
+  assert(m.weekNote(peak).includes('provisional'));
+  assert.equal(m.chartKmMax,40);
 });
 
 test('checkpoint sessions replace Sunday runs and retain their correct dates', () => {
   const m=loadProgram();
-  for(const [i,date,km] of [[27,'2027-05-09',10],[36,'2027-07-11',21.1]]){
+  for(const [i,date,km] of [[27,'2027-05-09',10],[36,'2027-07-11',10]]){
     const w=m.weeks[i],run=w.runs.at(-1);
     assert.equal(m.dateFor(w,run),date);
     assert.equal(run.km,km);
@@ -94,29 +90,29 @@ test('three optional pace practices occur only in cutbacks and inside Wednesday 
     assert.equal(w.runs.filter(r=>r.optionalPace).length,1);
     const r=w.runs.find(r=>r.optionalPace);
     assert.equal(r.day,2);
-    assert(r.detail.includes('otherwise run the whole distance easy'));
+    assert(r.detail.includes('Choose the whole run easy'));
     assert(!m.strengthFor(w,r));
   }
 });
 
-test('taper and every race-week summary separate 9 km training from the marathon', () => {
+test('taper and every race-week summary separate 7 km training from the half marathon', () => {
   const m=loadProgram(),race=m.weeks[50];
-  assert.equal(m.weeks[48].trainingKm,46);
-  assert.equal(m.weeks[49].trainingKm,33);
-  assert.equal(race.trainingKm,9);
-  assert.equal(race.raceKm,42.195);
-  assert.equal(race.total,51.195);
+  assert.equal(m.weeks[48].trainingKm,35);
+  assert.equal(m.weeks[49].trainingKm,22);
+  assert.equal(race.trainingKm,7);
+  assert.equal(race.raceKm,21.0975);
+  assert.equal(race.total,28.0975);
   assert.equal(race.runs.map(r=>r.day).join(','),'1,2,4,6');
   assert.equal(race.runs.filter(r=>r.race).length,1);
-  assert.equal(m.weekVolume(race),'9 km training + marathon');
+  assert.equal(m.weekVolume(race),'7 km training + half marathon');
   assert.equal(m.weekBadge(race),'Race week');
   m.selectWeek(50);
   const html=m.plan();
-  assert(html.includes('9 km training + marathon'));
-  assert(html.includes('9 km training + 42.195 km marathon'));
+  assert(html.includes('7 km training + half marathon'));
+  assert(html.includes('7 km training + 21.1 km half marathon'));
   assert(!html.includes('51.2 km'));
   assert(m.overview().includes('km before race'));
-  assert(m.weekNote(race).includes('No pace practice or strength sessions'));
+  assert(m.weekNote(race).includes('Skip pace practice and strength'));
 });
 
 test('strength is phased in after easy runs, reduced during taper, absent on rest/long/race days', () => {
@@ -126,7 +122,7 @@ test('strength is phased in after easy runs, reduced during taper, absent on res
   assert.equal(count(2),1);
   assert.equal(count(3),2);
   assert.equal(count(47),2);
-  assert.equal(count(48),1);
+  assert.equal(count(48),2);
   assert.equal(count(49),1);
   assert.equal(count(50),0);
   for(const w of m.weeks)for(const r of w.runs)
@@ -146,7 +142,7 @@ test('warm-up and distance accounting are explicit; rehearsals open fueling with
   assert.equal(m.sessionExtras(m.weeks[50],m.weeks[50].runs.at(-1)),'');
   const rehearsal=m.weeks[45];
   assert(m.sessionExtras(rehearsal,rehearsal.runs.at(-1)).includes('data-action="fuel-long"'));
-  assert.equal(rehearsal.runs.length,5);
+  assert.equal(rehearsal.runs.length,4);
 });
 
 test('all weekly views render without modifying existing run logs', () => {
@@ -194,9 +190,27 @@ test('Today shares session guidance and logs, including recovery and race week',
   assert.match(html,/Optional 15–30 min relaxed walk/);
   assert.doesNotMatch(html,/data-log=/);
   m.selectWeek(50);m.selectDay(6);html=m.todayPage();
-  assert.match(html,/9 km training \+ marathon/);
-  assert.match(html,/Race day · 42.195 km/);
+  assert.match(html,/7 km training \+ half marathon/);
+  assert.match(html,/Race day · 21.1 km/);
   assert.doesNotMatch(html,/Optional strength/);
   m.selectWeek(1);m.selectDay(1);
   assert.match(m.todayPage(),/Optional strength/);
+});
+
+
+test('all views and race fueling use the half-marathon goal', () => {
+  const m=loadProgram();
+  const oldTargets=/42\.195|42\.2|70 km|sub-5|35 km long|five-run|five-day|8:00 AM/;
+  for(const week of m.weeks){
+    m.selectWeek(week.index);
+    for(const html of [m.overview(),m.plan(),m.todayPage()])assert.doesNotMatch(html,oldTargets);
+  }
+  m.fuelState.mode='race';
+  const html=m.fueling();
+  assert.match(html,/HALF MARATHON · 21.1 KM/);
+  assert.doesNotMatch(html,/AROUND 5 HOURS|8 AM|90 g/);
+  const handler=m.events.click[0];
+  handler({target:{closest:()=>({dataset:{fuelMode:'race'}})}});
+  assert.equal(m.fuelState.minutes,180);
+  assert.equal(m.fuelState.target,30);
 });
