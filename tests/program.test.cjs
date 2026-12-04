@@ -55,20 +55,22 @@ test('run/walk totals, continuous bridge, and 3 → 4 frequency are consistent',
   assert(m.weekNote(m.weeks[39]).includes('25–30 km'));
 });
 
-test('half-marathon distances add up, with a 35 km peak and 16 km maximum training run', () => {
+test('half-marathon distances add up, with a 39 km peak and 20 km maximum training run', () => {
   const m=loadProgram();
   for(const w of m.weeks.filter(w=>w.total!==null)){
     assert(Math.abs(w.total-w.runs.reduce((sum,r)=>sum+r.km,0))<1e-8);
-    assert(w.runs.every(r=>r.race||r.km<=16));
+    assert(w.runs.every(r=>r.race||r.km<=20));
   }
-  assert.equal(Math.max(...m.weeks.map(w=>w.trainingKm||0)),35);
-  const peak=m.weeks[48];
-  assert.equal(peak.start,'2027-09-27');
-  assert.equal(peak.runs.map(r=>r.km).join(','),'6,7,6,16');
+  assert.equal(Math.max(...m.weeks.map(w=>w.trainingKm||0)),39);
+  const peak=m.weeks[47];
+  assert.equal(peak.start,'2027-09-20');
+  assert.equal(peak.runs.map(r=>r.km).join(','),'6,7,6,20');
   assert.equal(peak.runs.map(r=>r.day).join(','),'1,2,3,6');
-  assert.equal(m.dateFor(peak,peak.runs.at(-1)),'2027-10-03');
-  assert(m.weekNote(peak).includes('provisional'));
+  assert.equal(m.dateFor(peak,peak.runs.at(-1)),'2027-09-26');
+  assert(m.weekNote(peak).includes('optional'));
   assert.equal(m.chartKmMax,40);
+  assert.equal(m.weeks.slice(39,49).map(w=>w.runs.at(-1).km).join(','),'14,15,10,16,17,12,18,14,20,14');
+  assert.equal(m.dateFor(m.weeks[50],m.weeks[50].runs.at(-1)),'2027-10-17');
 });
 
 test('checkpoint sessions replace Sunday runs and retain their correct dates', () => {
@@ -97,7 +99,7 @@ test('three optional pace practices occur only in cutbacks and inside Wednesday 
 
 test('taper and every race-week summary separate 7 km training from the half marathon', () => {
   const m=loadProgram(),race=m.weeks[50];
-  assert.equal(m.weeks[48].trainingKm,35);
+  assert.equal(m.weeks[48].trainingKm,28);
   assert.equal(m.weeks[49].trainingKm,22);
   assert.equal(race.trainingKm,7);
   assert.equal(race.raceKm,21.0975);

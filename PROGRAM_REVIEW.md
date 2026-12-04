@@ -10,11 +10,11 @@ The schedule now prepares for 21.1 km. The user confirmed October 17, 2027 as th
 - Weeks 11–22 build consistency and introduce a fourth easy run when ready.
 - Weeks 23–39 build and maintain a comfortable 25–30 km base. Easier weeks allow recovery. Review planned breaks, progression and longer outings with a qualified running coach.
 - Weeks 40–49 form the specific half-marathon build. All faster sections are optional and fit within existing distance in easier weeks.
-- The largest training week is September 27–October 3, with Tuesday 6 km, Wednesday 7 km, Thursday 6 km and Sunday up to 16 km. Total 35 km.
-- The longest training run is provisionally 16 km. At 9:00/km that takes about 2 hours 24 minutes, so duration and recovery should guide shortening it.
+- The largest training week is September 20–26, with Tuesday 6 km, Wednesday 7 km, Thursday 6 km and Sunday up to 20 km. Total 39 km.
+- The optional longest training run is 20 km on September 26, three weeks before race day. Long runs in the specific build progress through 14, 15, 10, 16, 17, 12, 18, 14, 20 and 14 km, including easier weeks. At 9:00/km the 20 km outing takes about 3 hours. Review readiness, duration and recovery with a qualified running coach before attempting it. September 27–October 3 reduces the week to 28 km with a 14 km long run.
 - Two taper weeks start October 4. The first totals 22 km. Race week has Tuesday 3 km, Wednesday 2 km, an optional Friday 2 km, and Sunday's 21.0975 km race. Training and race totals display separately.
 - May 9 and July 11 both have comfortable 10 km checkpoints replacing Sunday's run.
-- Optional steady-effort practice occurs August 11, September 1 and September 22, only after comfortable consistent training.
+- Optional steady-effort practice occurs August 11, September 1 and September 15, only after comfortable consistent training.
 
 ## Consistency checks
 
